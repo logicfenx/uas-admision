@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/uas-admision",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a uas-admision",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/uas-admision.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://bitcu.co/uas-admision/"
+    },
+    "homepage": "https://bitcu.co/uas-admision/"
+}
